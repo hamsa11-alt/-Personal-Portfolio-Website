@@ -1,0 +1,27 @@
+body {
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("https://www.mindinventory.com/blog/wp-content/uploads/2022/10/frontend-development-tools.png") center/cover no-repeat;
+  color: white;
+}
+
+.skill-box {
+  background: #f8f9fa;
+  border: 2px solid #0d6efd;
+  border-radius: 8px;
+  padding: 15px;
+  font-weight: 600;
+  margin: 5px;
+  transition: transform 0.3s;
+}
+
+.skill-box:hover {
+  transform: scale(1.1);
+  background: #0d6efd;
+  color: white;
+}
